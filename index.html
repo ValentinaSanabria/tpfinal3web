@@ -1,5 +1,4 @@
-
-<!-- Valentina Denise Fernandez Sanabria  Legajo: 85135/8  Comisión: 4 -->
+<!-- Valentina Denise Fernandez Sanabria  Legajo: 85135/8  Comision: 4 -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -79,19 +78,6 @@
       margin-bottom: 0.6rem;
     }
 
-    .tarjeta-app {
-      background-color: #100c24;
-      color: #f6f2ff;
-      border: 2px solid #ff4ecd;
-      box-shadow: 4px 4px 0 #00f5d4;
-      height: 100%;
-    }
-
-    .tarjeta-app.borde-cian {
-      border-color: #00f5d4;
-      box-shadow: 4px 4px 0 #ffd166;
-    }
-
     h1, h2, h3, h4 {
       color: #ffd166;
       margin-top: 0;
@@ -100,31 +86,6 @@
     p, li {
       line-height: 1.55;
       font-size: 1.05rem;
-    }
-
-    .paper-btn {
-      background-color: #ff4ecd;
-      color: #ffffff;
-      border: 2px solid #ffd166;
-      box-shadow: 3px 3px 0 #00f5d4;
-    }
-
-    .paper-btn:hover {
-      background-color: #e638b8;
-      color: #ffffff;
-    }
-
-    .paper-btn.btn-secondary {
-      background-color: #00d2a8;
-      color: #0b081a;
-      border: 2px solid #ffd166;
-      box-shadow: 3px 3px 0 #ff4ecd;
-      font-weight: bold;
-    }
-
-    .paper-btn.btn-secondary:hover {
-      background-color: #00b894;
-      color: #0b081a;
     }
 
     .etapa-item {
@@ -137,6 +98,20 @@
       border-top: none;
       padding-top: 0;
       margin-top: 0;
+    }
+
+    /* ventanasdonde se ven los sketches */
+    .visor {
+      margin-bottom: 2rem;
+    }
+
+    .visor iframe {
+      display: block;
+      width: 100%;
+      height: 520px; 
+      border: 2px solid #00f5d4;
+      box-shadow: 6px 6px 0 #ff4ecd;
+      background-color: #000000;
     }
   </style>
 </head>
@@ -164,7 +139,7 @@
 
   <main class="container" style="margin-top: 95px;">
 
-    <!-- 1. PROYECTO / TEMÁTICA -->
+    <!-- 1. PROYECTO / TEMATICA -->
     <section id="proyecto" class="paper bloque-fanzine">
       <div class="cabecera-proyecto">
         <span class="etiqueta-fanzine">ARCADE · 1978 · P5.JS</span>
@@ -175,41 +150,28 @@
       </p>
     </section>
 
-    <!-- 2. ACCESO DIRECTO -->
+    <!-- 2. ACCESO DIRECTO los sketches se juegan dentro de la pAgina -->
     <section id="acceso" class="paper bloque-fanzine">
       <h2>2. Acceso directo</h2>
-      <div class="row">
-        <div class="col-6 col">
-          <div class="card tarjeta-app">
-            <div class="card-body">
-              <h4 class="card-title">Aventura Gráfica Interactiva</h4>
-              <p class="card-text">
-                Entrás a la historia y vas eligiendo qué hace la protagonista. Cada decisión te lleva a una pantalla distinta, con dibujos, textos y finales diferentes según lo que elijas. Si te gusta más explorar que jugar a los tiros, empezá por acá. Con el mouse podés hacer clic en las opciones.
-              </p>
-              <a class="paper-btn" href="https://github.com/ValentinaSanabria/pmiw/tree/tpfinalparte2/tpfinalparte1" target="_blank" rel="noopener noreferrer">
-                Abrir Aventura Gráfica
-              </a>
-            </div>
-          </div>
-        </div>
 
-        <div class="col-6 col">
-          <div class="card tarjeta-app borde-cian">
-            <div class="card-body">
-              <h4 class="card-title">Videojuego en p5.js</h4>
-              <p class="card-text">
-                El juego clásico: movés tu nave con el mouse, disparás haciendo clic y tenés que bajar a todos los invasores antes de que lleguen abajo. Está programado todo en p5.js.
-              </p>
-              <a class="paper-btn btn-secondary" href="https://github.com/ValentinaSanabria/pmiw/tree/tpfinalparte2/tpfinalparte2" target="_blank" rel="noopener noreferrer">
-                Jugar en p5.js
-              </a>
-            </div>
-          </div>
-        </div>
+      <div class="visor">
+        <h3>Aventura Gráfica Interactiva</h3>
+        <p>
+          Entrás a la historia y vas eligiendo qué hace la protagonista. Cada decisión te lleva a una pantalla distinta, con dibujos, textos y finales diferentes según lo que elijas. Hacé clic adentro de la ventana para empezar.
+        </p>
+        <iframe src="tpfinalparte1/index.html" title="Aventura Gráfica Interactiva"></iframe>
+      </div>
+
+      <div class="visor">
+        <h3>Videojuego Space Invaders</h3>
+        <p>
+          El juego clásico: movés tu nave con el mouse, disparás haciendo clic y tenés que bajar a todos los invasores antes de que lleguen abajo. Hacé clic adentro de la ventana para empezar.
+        </p>
+        <iframe src="tpfinalparte2/index.html" title="Videojuego Space Invaders"></iframe>
       </div>
     </section>
 
-    <!-- 3. PROCESO DE PRODUCCIÓN -->
+    <!-- 3. PROCESO DE PRODUCCION -->
     <section id="produccion" class="paper bloque-fanzine">
       <h2>3. Proceso de producción</h2>
       <p>
@@ -274,12 +236,4 @@
       };
 
       p.windowResized = () => {
-        p.resizeCanvas(p.windowWidth, p.windowHeight);
-        generarEstrellas();
-        p.redraw();
-      };
-    });
-  </script>
-
-</body>
-</html>
+        p.resizeCanvas(p.windowWid
